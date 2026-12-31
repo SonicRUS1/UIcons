@@ -1,0 +1,9 @@
+UIcons — quality report
+icons expected: 500; found: 500
+categories: system: 100; shop: 100; social: 100; media: 100; progress: 100
+format: PNG RGB 512x512
+unique files (md5): 500; duplicates: none
+size min/avg/max, KB: 141/192/260
+problems: none
+glyphs used: 500 unique
+slugs used: 500 unique

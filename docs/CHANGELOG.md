@@ -2,6 +2,15 @@
 
 All notable changes to UIcons are documented here.
 
+## [Unreleased] — 2026-12-31
+
+### Changed
+
+- README hero is now at the top: **UIcons** title, tagline, Download / release / downloads / stars buttons, and the **English · Русский** switch.
+- The banner is clickable and leads straight to `UIcons.zip`.
+- Banner and social preview refreshed: the icon pack is shown on an **iPhone 17 screen** with Dynamic Island, status bar and home-screen grid.
+- Preview assets moved to `previews/`, sample icons to `samples/`, and secondary docs (`README.ru.md`, `CHANGELOG.md`, `README.txt`, `quality-report.txt`) to `docs/` — the root file list is now short and the README is visible much earlier.
+
 ## [1.0.0] — 2026-12-31
 
 ### Added

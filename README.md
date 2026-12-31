@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="social-preview-en.jpg" alt="UIcons — 500 glossy 3D UI icons for Roblox Studio" width="100%">
-</p>
-
 <h1 align="center">UIcons</h1>
 
 <p align="center">
-  <strong>500 glossy 3D UI icons for Roblox Studio — one consistent style, five categories, 512×512 PNG.</strong>
+  <strong>500 glossy 3D UI icons for Roblox Studio — 512×512 PNG, 5 categories, free download.</strong>
 </p>
 
 <p align="center">
@@ -13,6 +9,11 @@
   <a href="https://github.com/SonicRUS1/UIcons/releases"><img src="https://img.shields.io/github/v/release/SonicRUS1/UIcons?style=for-the-badge&color=4f7cff" alt="Latest release"></a>
   <a href="https://github.com/SonicRUS1/UIcons/releases"><img src="https://img.shields.io/github/downloads/SonicRUS1/UIcons/total?style=for-the-badge&color=2ea44f" alt="Downloads"></a>
   <a href="https://github.com/SonicRUS1/UIcons/stargazers"><img src="https://img.shields.io/github/stars/SonicRUS1/UIcons?style=for-the-badge&color=f5a623" alt="Stars"></a>
+  &nbsp;·&nbsp; <b>English</b> · <a href="docs/README.ru.md">Русский</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><img src="previews/social-preview-en.jpg" alt="UIcons — 500 glossy 3D UI icons for Roblox Studio, UI preview on iPhone 17" width="100%"></a>
 </p>
 
 <p align="center">
@@ -23,23 +24,19 @@
   <img src="https://img.shields.io/badge/License-Apache%202.0-2ea44f?style=for-the-badge" alt="Apache 2.0">
 </p>
 
-<p align="center">
-  <b>English</b> · <a href="README.ru.md">Русский</a>
-</p>
-
 **UIcons** is a free icon pack for Roblox Studio interfaces: **500 unique glossy 3D icons** drawn in one visual style. No mixed packs, no random styles — drop them into your UI and go.
 
 <p align="center">
-  <img src="sample-001-settings.png" width="72" alt="Settings">
-  <img src="sample-106-coin.png" width="72" alt="Coin">
-  <img src="sample-206-chat.png" width="72" alt="Chat">
-  <img src="sample-304-music-off.png" width="72" alt="Music off">
-  <img src="sample-306-play.png" width="72" alt="Play">
-  <img src="sample-404-trophy.png" width="72" alt="Trophy">
-  <img src="sample-406-inventory.png" width="72" alt="Inventory">
-  <img src="sample-408-calendar.png" width="72" alt="Calendar">
-  <img src="sample-208-bell.png" width="72" alt="Bell">
-  <img src="sample-500-travel-explore.png" width="72" alt="Travel and explore">
+  <img src="samples/sample-001-settings.png" width="72" alt="Settings">
+  <img src="samples/sample-106-coin.png" width="72" alt="Coin">
+  <img src="samples/sample-206-chat.png" width="72" alt="Chat">
+  <img src="samples/sample-304-music-off.png" width="72" alt="Music off">
+  <img src="samples/sample-306-play.png" width="72" alt="Play">
+  <img src="samples/sample-404-trophy.png" width="72" alt="Trophy">
+  <img src="samples/sample-406-inventory.png" width="72" alt="Inventory">
+  <img src="samples/sample-408-calendar.png" width="72" alt="Calendar">
+  <img src="samples/sample-208-bell.png" width="72" alt="Bell">
+  <img src="samples/sample-500-travel-explore.png" width="72" alt="Travel and explore">
 </p>
 
 ## Download
@@ -75,42 +72,42 @@
 - **500 unique PNG icons**, 512×512 px, RGB (1:1)
 - **5 categories × 100 icons**
 - **Filenames:** `001-settings.png` … `500-travel-explore.png`
-- **Preview sheets:** `contact-sheet-*.jpg` and 150 px readability sheets `150px-*.jpg`
-- **Full icon list:** [README.txt](README.txt) · **Quality check:** [quality-report.txt](quality-report.txt)
+- **Preview sheets:** `previews/contact-sheet-*.jpg` and 150 px readability sheets `previews/150px-*.jpg`
+- **Full icon list:** [README.txt](docs/README.txt) · **Quality check:** [quality-report.txt](docs/quality-report.txt)
 
 ## Preview
 
 <details open>
 <summary><b>001–100 — System & Navigation</b></summary>
 <br>
-<img src="contact-sheet-001-100.jpg" alt="UIcons 001–100 — System & Navigation preview">
+<img src="previews/contact-sheet-001-100.jpg" alt="UIcons 001–100 — System & Navigation preview">
 </details>
 
 <details>
 <summary><b>101–200 — Shop & Economy</b></summary>
 <br>
-<img src="contact-sheet-101-200.jpg" alt="UIcons 101–200 — Shop & Economy preview">
+<img src="previews/contact-sheet-101-200.jpg" alt="UIcons 101–200 — Shop & Economy preview">
 </details>
 
 <details>
 <summary><b>201–300 — Profile, Social & Communication</b></summary>
 <br>
-<img src="contact-sheet-201-300.jpg" alt="UIcons 201–300 — Profile, Social & Communication preview">
+<img src="previews/contact-sheet-201-300.jpg" alt="UIcons 201–300 — Profile, Social & Communication preview">
 </details>
 
 <details>
 <summary><b>301–400 — Audio, Media & Display</b></summary>
 <br>
-<img src="contact-sheet-301-400.jpg" alt="UIcons 301–400 — Audio, Media & Display preview">
+<img src="previews/contact-sheet-301-400.jpg" alt="UIcons 301–400 — Audio, Media & Display preview">
 </details>
 
 <details>
 <summary><b>401–500 — Progress, Rewards & Gameplay</b></summary>
 <br>
-<img src="contact-sheet-401-500.jpg" alt="UIcons 401–500 — Progress, Rewards & Gameplay preview">
+<img src="previews/contact-sheet-401-500.jpg" alt="UIcons 401–500 — Progress, Rewards & Gameplay preview">
 </details>
 
-Readability test sheets at 150 px: [001–100](150px-001-100.jpg) · [101–200](150px-101-200.jpg) · [201–300](150px-201-300.jpg) · [301–400](150px-301-400.jpg) · [401–500](150px-401-500.jpg)
+Readability test sheets at 150 px: [001–100](previews/150px-001-100.jpg) · [101–200](previews/150px-101-200.jpg) · [201–300](previews/150px-201-300.jpg) · [301–400](previews/150px-301-400.jpg) · [401–500](previews/150px-401-500.jpg)
 
 ## Quick start in Roblox Studio
 
@@ -151,11 +148,11 @@ button.Parent = script.Parent
 | Categories | 5 × 100 icons |
 | File naming | `001-settings.png` … `500-travel-explore.png` |
 | Archive | `UIcons.zip` — flat root, only PNG files |
-| Duplicates | None — 500 unique files, 500 unique slugs and 500 unique glyphs per `quality-report.txt` |
+| Duplicates | None — 500 unique files, 500 unique slugs and 500 unique glyphs per `docs/quality-report.txt` |
 
 Each icon is a complete square tile with its own background — use `UICorner` or an `ImageMask` when you need rounded corners or a custom shape.
 
-150 px readability previews: [001–100](150px-001-100.jpg) · [101–200](150px-101-200.jpg) · [201–300](150px-201-300.jpg) · [301–400](150px-301-400.jpg) · [401–500](150px-401-500.jpg)
+150 px readability previews: [001–100](previews/150px-001-100.jpg) · [101–200](previews/150px-101-200.jpg) · [201–300](previews/150px-201-300.jpg) · [301–400](previews/150px-301-400.jpg) · [401–500](previews/150px-401-500.jpg)
 
 ## License & attribution
 
@@ -205,7 +202,7 @@ No. They are standard PNG files and will work in any engine or editor that suppo
 <details>
 <summary><b>Where can I see all 500 icons?</b></summary>
 
-Expand the preview sheets above, check `contact-sheet-*.jpg` in this repository, or open [README.txt](README.txt) for the complete list of filenames.
+Expand the preview sheets above, check `previews/contact-sheet-*.jpg` in this repository, or open [README.txt](docs/README.txt) for the complete list of filenames.
 </details>
 
 <details>
@@ -219,8 +216,8 @@ Expand the preview sheets above, check `contact-sheet-*.jpg` in this repository,
 - If UIcons saves you time, **star the repository** and share it with other Roblox creators.
 - Found a bug, a typo or a missing icon? [Open an issue](https://github.com/SonicRUS1/UIcons/issues).
 - Read the launch post on DEV Community: [I made UIcons — 500 glossy 3D UI icons for Roblox Studio](https://dev.to/sonicrus1/i-made-uicons-500-glossy-3d-ui-icons-for-roblox-studio-free-pack-2hd8).
-- See what changed between versions in [CHANGELOG.md](CHANGELOG.md).
+- See what changed between versions in [CHANGELOG.md](docs/CHANGELOG.md).
 
 <p align="center">
-  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><strong>Download UIcons.zip</strong></a> · <a href="README.ru.md">Русская версия</a>
+  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><strong>Download UIcons.zip</strong></a> · <a href="docs/README.ru.md">Русская версия</a>
 </p>

@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="social-preview.jpg" alt="UIcons — 500 глянцевых 3D-иконок интерфейса для Roblox" width="100%">
-</p>
-
 <h1 align="center">UIcons</h1>
 
 <p align="center">
-  <strong>500 глянцевых 3D-иконок интерфейса для Roblox Studio — единый стиль, 5 категорий, PNG 512×512.</strong>
+  <strong>500 глянцевых 3D-иконок интерфейса для Roblox Studio — 512×512 PNG, 5 категорий, бесплатно.</strong>
 </p>
 
 <p align="center">
@@ -13,6 +9,11 @@
   <a href="https://github.com/SonicRUS1/UIcons/releases"><img src="https://img.shields.io/github/v/release/SonicRUS1/UIcons?style=for-the-badge&color=4f7cff" alt="Последний релиз"></a>
   <a href="https://github.com/SonicRUS1/UIcons/releases"><img src="https://img.shields.io/github/downloads/SonicRUS1/UIcons/total?style=for-the-badge&color=2ea44f" alt="Скачивания"></a>
   <a href="https://github.com/SonicRUS1/UIcons/stargazers"><img src="https://img.shields.io/github/stars/SonicRUS1/UIcons?style=for-the-badge&color=f5a623" alt="Звёзды"></a>
+  &nbsp;·&nbsp; <a href="../README.md">English</a> · <b>Русский</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><img src="../previews/social-preview.jpg" alt="UIcons — 500 глянцевых 3D-иконок для Roblox Studio, превью интерфейса на iPhone 17" width="100%"></a>
 </p>
 
 <p align="center">
@@ -23,23 +24,19 @@
   <img src="https://img.shields.io/badge/Лицензия-Apache%202.0-2ea44f?style=for-the-badge" alt="Apache 2.0">
 </p>
 
-<p align="center">
-  <a href="README.md">English</a> · <b>Русский</b>
-</p>
-
 **UIcons** — бесплатный набор иконок для интерфейсов Roblox Studio: **500 уникальных глянцевых 3D-иконок** в едином стиле. Никаких сборных наборов и случайных стилей — загружайте и используйте в своём UI.
 
 <p align="center">
-  <img src="sample-001-settings.png" width="72" alt="Настройки">
-  <img src="sample-106-coin.png" width="72" alt="Монета">
-  <img src="sample-206-chat.png" width="72" alt="Чат">
-  <img src="sample-304-music-off.png" width="72" alt="Музыка выключена">
-  <img src="sample-306-play.png" width="72" alt="Воспроизведение">
-  <img src="sample-404-trophy.png" width="72" alt="Кубок">
-  <img src="sample-406-inventory.png" width="72" alt="Инвентарь">
-  <img src="sample-408-calendar.png" width="72" alt="Календарь">
-  <img src="sample-208-bell.png" width="72" alt="Колокольчик">
-  <img src="sample-500-travel-explore.png" width="72" alt="Путешествия и исследование">
+  <img src="../samples/sample-001-settings.png" width="72" alt="Настройки">
+  <img src="../samples/sample-106-coin.png" width="72" alt="Монета">
+  <img src="../samples/sample-206-chat.png" width="72" alt="Чат">
+  <img src="../samples/sample-304-music-off.png" width="72" alt="Музыка выключена">
+  <img src="../samples/sample-306-play.png" width="72" alt="Воспроизведение">
+  <img src="../samples/sample-404-trophy.png" width="72" alt="Кубок">
+  <img src="../samples/sample-406-inventory.png" width="72" alt="Инвентарь">
+  <img src="../samples/sample-408-calendar.png" width="72" alt="Календарь">
+  <img src="../samples/sample-208-bell.png" width="72" alt="Колокольчик">
+  <img src="../samples/sample-500-travel-explore.png" width="72" alt="Путешествия и исследование">
 </p>
 
 ## Скачать
@@ -50,7 +47,7 @@
 | **Прямая ссылка** | **[UIcons.zip](https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip)** |
 | **Размер архива** | ~94 МБ |
 | **Что в архиве** | 500 PNG-иконок в одной плоской папке — без вложенных папок, превью и лишних файлов |
-| **Лицензия** | Apache License 2.0 — см. [LICENSE-MaterialIcons.txt](LICENSE-MaterialIcons.txt) |
+| **Лицензия** | Apache License 2.0 — см. [LICENSE-MaterialIcons.txt](../LICENSE-MaterialIcons.txt) |
 | **Все релизы** | [Страница релизов](https://github.com/SonicRUS1/UIcons/releases) |
 
 ## Почему UIcons?
@@ -83,34 +80,34 @@
 <details open>
 <summary><b>001–100 — Система и навигация</b></summary>
 <br>
-<img src="contact-sheet-001-100.jpg" alt="UIcons 001–100 — система и навигация">
+<img src="../previews/contact-sheet-001-100.jpg" alt="UIcons 001–100 — система и навигация">
 </details>
 
 <details>
 <summary><b>101–200 — Магазин и экономика</b></summary>
 <br>
-<img src="contact-sheet-101-200.jpg" alt="UIcons 101–200 — магазин и экономика">
+<img src="../previews/contact-sheet-101-200.jpg" alt="UIcons 101–200 — магазин и экономика">
 </details>
 
 <details>
 <summary><b>201–300 — Профиль, соцсети и связь</b></summary>
 <br>
-<img src="contact-sheet-201-300.jpg" alt="UIcons 201–300 — профиль, соцсети и связь">
+<img src="../previews/contact-sheet-201-300.jpg" alt="UIcons 201–300 — профиль, соцсети и связь">
 </details>
 
 <details>
 <summary><b>301–400 — Аудио, плеер и экран</b></summary>
 <br>
-<img src="contact-sheet-301-400.jpg" alt="UIcons 301–400 — аудио, плеер и экран">
+<img src="../previews/contact-sheet-301-400.jpg" alt="UIcons 301–400 — аудио, плеер и экран">
 </details>
 
 <details>
 <summary><b>401–500 — Прогресс, награды и геймплей</b></summary>
 <br>
-<img src="contact-sheet-401-500.jpg" alt="UIcons 401–500 — прогресс, награды и геймплей">
+<img src="../previews/contact-sheet-401-500.jpg" alt="UIcons 401–500 — прогресс, награды и геймплей">
 </details>
 
-Листы проверки читаемости на 150 px: [001–100](150px-001-100.jpg) · [101–200](150px-101-200.jpg) · [201–300](150px-201-300.jpg) · [301–400](150px-301-400.jpg) · [401–500](150px-401-500.jpg)
+Листы проверки читаемости на 150 px: [001–100](../previews/150px-001-100.jpg) · [101–200](../previews/150px-101-200.jpg) · [201–300](../previews/150px-201-300.jpg) · [301–400](../previews/150px-301-400.jpg) · [401–500](../previews/150px-401-500.jpg)
 
 ## Быстрый старт в Roblox Studio
 
@@ -155,11 +152,11 @@ button.Parent = script.Parent
 
 Каждая иконка — это готовая квадратная плитка со своим фоном. Для круглых углов или другой формы используйте `UICorner` или `ImageMask`.
 
-Превью читаемости на 150 px: [001–100](150px-001-100.jpg) · [101–200](150px-101-200.jpg) · [201–300](150px-201-300.jpg) · [301–400](150px-301-400.jpg) · [401–500](150px-401-500.jpg)
+Превью читаемости на 150 px: [001–100](../previews/150px-001-100.jpg) · [101–200](../previews/150px-101-200.jpg) · [201–300](../previews/150px-201-300.jpg) · [301–400](../previews/150px-301-400.jpg) · [401–500](../previews/150px-401-500.jpg)
 
 ## Лицензия и атрибуция
 
-- UIcons распространяется под **Apache License 2.0**. Текст лицензии — в [LICENSE-MaterialIcons.txt](LICENSE-MaterialIcons.txt).
+- UIcons распространяется под **Apache License 2.0**. Текст лицензии — в [LICENSE-MaterialIcons.txt](../LICENSE-MaterialIcons.txt).
 - Силуэты иконок основаны на **Material Icons Round** от Google (Apache License 2.0): https://github.com/google/material-design-icons
 - Глянцевая 3D-стилизация — фаски, экструзия, нормали, свет, палитры и фоны — сделана процедурно для этого пака.
 - Сторонних логотипов, брендов и чужих игровых ассетов внутри нет.
@@ -222,5 +219,5 @@ button.Parent = script.Parent
 - История изменений: [CHANGELOG.md](CHANGELOG.md).
 
 <p align="center">
-  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><strong>Скачать UIcons.zip</strong></a> · <a href="README.md">English version</a>
+  <a href="https://github.com/SonicRUS1/UIcons/releases/download/v1.0.0/UIcons.zip"><strong>Скачать UIcons.zip</strong></a> · <a href="../README.md">English version</a>
 </p>
